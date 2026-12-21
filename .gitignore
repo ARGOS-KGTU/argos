@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Not defterleri
+.ipynb_checkpoints/
+
+# Ham veri git'e girmez (ortak sürücüde tutulur)
+data/raw/
+data/interim/
+*.mat
+*.rar
+*.zip
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
